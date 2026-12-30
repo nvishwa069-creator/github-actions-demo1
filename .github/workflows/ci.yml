@@ -34,5 +34,5 @@ jobs:
         run: mvn -B clean verify
 
       # Step 4: Run Java application
-    #   - name: Run Java Application
-    #     run: java -cp target/classes HelloApp
+    - name: Run Java Application
+       run: java -cp target/classes HelloApp
